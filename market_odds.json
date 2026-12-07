@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-06T16:25:31+00:00",
+    "generated_at_utc": "2026-12-07T20:49:47+00:00",
     "source": "Pinnacle via OddsPapi",
     "method": "Opponent team total Under 0.5, de-vigged against Over 0.5",
     "tournament_id": 1044,
@@ -48,7 +48,7 @@
       "away_opponent_team_total_0_5": null,
       "source": "Pinnacle",
       "method": "opponent_team_total_under_0.5_devig",
-      "market_updated_at": "2026-12-05T14:30:16.949Z"
+      "market_updated_at": "2026-11-24T18:45:30.852Z"
     }
   ]
 }
