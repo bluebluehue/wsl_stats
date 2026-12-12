@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-12T00:34:43+00:00",
+    "generated_at_utc": "2026-12-12T23:09:31+00:00",
     "source": "Pinnacle via OddsPapi",
     "method": "Opponent team total Under 0.5, de-vigged against Over 0.5",
     "tournament_id": 1044,
-    "fixture_count": 1,
+    "fixture_count": 0,
     "unmatched_fixture_count": 1,
     "learned_participant_count": 8,
     "participant_mapping": {
@@ -20,35 +20,5 @@
     "participant_mapping_method": "manual verified overrides + kickoff-unique fallback",
     "note": "A team's CS probability equals the opponent's fair probability of scoring 0 goals. Only Pinnacle bookmakerMarketId values explicitly ending in teamTotal with home/away 0.5 over+under outcomes are accepted; prices are normalized within that same market. Participant IDs are learned from kickoff-unique fixtures and reused to resolve simultaneous kickoffs."
   },
-  "fixtures": [
-    {
-      "match_id": "wpll::Football_Match::8f0ab8b17dcc4ad5b06eb5158bab7c23",
-      "fixture_id": "id1000104473346148",
-      "pinnacle_fixture_id": "1641755058",
-      "start_time_utc": "2026-12-12T12:45:00.000Z",
-      "home_team": "CHE",
-      "away_team": "LCL",
-      "home_name": "Chelsea",
-      "away_name": "London City Lionesses",
-      "home_market_cs_probability": 0.37082,
-      "away_market_cs_probability": null,
-      "home_opponent_team_total_0_5": {
-        "over_odds": 1.497,
-        "under_odds": 2.54,
-        "raw_under_probability": 0.393701,
-        "overround": 0.061703,
-        "fair_under_probability": 0.37082,
-        "main_line": true,
-        "bookmaker_market_id": "line/29/8713/1641755058/3835064395/0/teamTotal",
-        "market_type": "teamTotal",
-        "period": "full_match",
-        "team_total_side": "away",
-        "line": 0.5
-      },
-      "away_opponent_team_total_0_5": null,
-      "source": "Pinnacle",
-      "method": "opponent_team_total_under_0.5_devig",
-      "market_updated_at": "2026-11-24T18:45:30.852Z"
-    }
-  ]
+  "fixtures": []
 }
