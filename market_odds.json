@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-12T23:09:31+00:00",
+    "generated_at_utc": "2026-12-13T22:54:28+00:00",
     "source": "Pinnacle via OddsPapi",
     "method": "Opponent team total Under 0.5, de-vigged against Over 0.5",
     "tournament_id": 1044,
-    "fixture_count": 0,
-    "unmatched_fixture_count": 1,
+    "fixture_count": 2,
+    "unmatched_fixture_count": 4,
     "learned_participant_count": 8,
     "participant_mapping": {
       "606004": "LCL",
@@ -20,5 +20,64 @@
     "participant_mapping_method": "manual verified overrides + kickoff-unique fallback",
     "note": "A team's CS probability equals the opponent's fair probability of scoring 0 goals. Only Pinnacle bookmakerMarketId values explicitly ending in teamTotal with home/away 0.5 over+under outcomes are accepted; prices are normalized within that same market. Participant IDs are learned from kickoff-unique fixtures and reused to resolve simultaneous kickoffs."
   },
-  "fixtures": []
+  "fixtures": [
+    {
+      "match_id": "wpll::Football_Match::c9cb2e2965d346d1af1e64b87cc146b5",
+      "fixture_id": "id1000104473346152",
+      "pinnacle_fixture_id": "1642131117",
+      "start_time_utc": "2026-12-19T12:45:00.000Z",
+      "home_team": "BHA",
+      "away_team": "CHE",
+      "home_name": "Brighton & Hove Albion",
+      "away_name": "Chelsea",
+      "home_market_cs_probability": null,
+      "away_market_cs_probability": 0.434307,
+      "home_opponent_team_total_0_5": null,
+      "away_opponent_team_total_0_5": {
+        "over_odds": 1.666,
+        "under_odds": 2.17,
+        "raw_under_probability": 0.460829,
+        "overround": 0.06107,
+        "fair_under_probability": 0.434307,
+        "main_line": true,
+        "bookmaker_market_id": "line/29/8713/1642131117/3837229058/0/teamTotal",
+        "market_type": "teamTotal",
+        "period": "full_match",
+        "team_total_side": "home",
+        "line": 0.5
+      },
+      "source": "Pinnacle",
+      "method": "opponent_team_total_under_0.5_devig",
+      "market_updated_at": "2026-12-13T12:57:17.761Z"
+    },
+    {
+      "match_id": "wpll::Football_Match::c7476155edb74f6985bb47a73057cfa6",
+      "fixture_id": "id1000104473346164",
+      "pinnacle_fixture_id": "1642131116",
+      "start_time_utc": "2026-12-19T12:45:00.000Z",
+      "home_team": "AVL",
+      "away_team": "LCL",
+      "home_name": "Aston Villa",
+      "away_name": "London City Lionesses",
+      "home_market_cs_probability": null,
+      "away_market_cs_probability": 0.376869,
+      "home_opponent_team_total_0_5": null,
+      "away_opponent_team_total_0_5": {
+        "over_odds": 1.512,
+        "under_odds": 2.5,
+        "raw_under_probability": 0.4,
+        "overround": 0.061376,
+        "fair_under_probability": 0.376869,
+        "main_line": true,
+        "bookmaker_market_id": "line/29/8713/1642131116/3837471880/0/teamTotal",
+        "market_type": "teamTotal",
+        "period": "full_match",
+        "team_total_side": "home",
+        "line": 0.5
+      },
+      "source": "Pinnacle",
+      "method": "opponent_team_total_under_0.5_devig",
+      "market_updated_at": "2026-12-13T15:08:42.899Z"
+    }
+  ]
 }
