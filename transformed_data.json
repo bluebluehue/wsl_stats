@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "WSL Fantasy public JSON feeds used by create-team UI",
-    "generated_at_utc": "2026-12-16T02:58:42+00:00",
+    "generated_at_utc": "2026-12-16T18:01:55+00:00",
     "team_forecast_data": {
       "available": true,
       "input_file": "team_forecasts.json",
@@ -15,14 +15,14 @@
       "fixture_count": 2,
       "source": "Pinnacle via OddsPapi",
       "method": "Opponent team total Under 0.5, de-vigged against Over 0.5",
-      "generated_at_utc": "2026-12-16T02:58:16+00:00",
+      "generated_at_utc": "2026-12-16T18:01:34+00:00",
       "note": "Market CS% is kept separate from the independent GK model for calibration; it is not yet blended into GK Fix."
     },
     "current_season_team_evidence": {
       "available": true,
       "input_file": "involvement_history.json",
       "match_count": 132,
-      "generated_at_utc": "2026-12-15T03:44:43+00:00",
+      "generated_at_utc": "2026-12-16T02:58:44+00:00",
       "source": "Public Opta Player Stats widget match-event feed",
       "attack_signal_weights": {
         "shots_on_target": 5.0,
@@ -659,7 +659,7 @@
     "fixture_count": 314,
     "fixture_schedule_sync": {
       "website_url": "https://www.wslfootball.com/fixtures/index",
-      "verified_at_utc": "2026-12-16T02:58:21+00:00",
+      "verified_at_utc": "2026-12-16T18:01:37+00:00",
       "website_matches_received": 384,
       "fantasy_league_fixtures": 314,
       "matched_with_confirmed_kickoff": 301,
@@ -57615,8 +57615,8 @@
       "Visionary": false,
       "Total Points": 0,
       "Previous Season Points": 73,
-      "Selected Percentage": 3.0,
-      "Selected Percentage Change 1W": 0.0,
+      "Selected Percentage": 2.0,
+      "Selected Percentage Change 1W": -1.0,
       "Selected Percentage Change Since Last Global Price Change": 0.0,
       "Recommendation": "Differential",
       "Hot Pick": false,

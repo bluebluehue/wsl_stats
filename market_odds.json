@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-16T02:58:16+00:00",
+    "generated_at_utc": "2026-12-16T18:01:34+00:00",
     "source": "Pinnacle via OddsPapi",
     "method": "Opponent team total Under 0.5, de-vigged against Over 0.5",
     "tournament_id": 1044,
     "fixture_count": 2,
-    "unmatched_fixture_count": 3,
+    "unmatched_fixture_count": 4,
     "learned_participant_count": 8,
     "participant_mapping": {
       "606004": "LCL",
@@ -40,7 +40,7 @@
         "overround": 0.061064,
         "fair_under_probability": 0.402757,
         "main_line": true,
-        "bookmaker_market_id": "line/29/8713/1642131117/3838761067/0/teamTotal",
+        "bookmaker_market_id": "line/29/8713/1642131117/3839581680/0/teamTotal",
         "market_type": "teamTotal",
         "period": "full_match",
         "team_total_side": "home",
@@ -69,7 +69,7 @@
         "overround": 0.061376,
         "fair_under_probability": 0.376869,
         "main_line": true,
-        "bookmaker_market_id": "line/29/8713/1642131116/3838452887/0/teamTotal",
+        "bookmaker_market_id": "line/29/8713/1642131116/3839599079/0/teamTotal",
         "market_type": "teamTotal",
         "period": "full_match",
         "team_total_side": "home",
