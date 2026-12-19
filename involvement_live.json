@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T14:42:37.618735Z",
+    "generated_at": "2026-12-19T17:51:37.975642Z",
     "refresh_interval_minutes": 15,
-    "candidate_match_count": 2,
+    "candidate_match_count": 0,
     "match_count": 2,
     "failures": [],
     "scoring_note": "Rules/Opta-derived involvement values reconciled against the official WSL Fantasy player-match feed.",
@@ -804,7 +804,8 @@
           "bonus_rank": null
         }
       ],
-      "event_count": 1698
+      "event_count": 1698,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::c9cb2e2965d346d1af1e64b87cc146b5",
@@ -1575,7 +1576,8 @@
           "bonus_rank": null
         }
       ],
-      "event_count": 1679
+      "event_count": 1679,
+      "carried_forward": true
     }
   ]
 }
