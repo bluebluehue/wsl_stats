@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T17:47:53.040998Z",
+    "generated_at": "2026-12-20T19:58:40.598065Z",
     "refresh_interval_minutes": 15,
-    "candidate_match_count": 7,
+    "candidate_match_count": 0,
     "match_count": 10,
     "failures": [],
     "scoring_note": "Rules/Opta-derived involvement values reconciled against the official WSL Fantasy player-match feed.",
@@ -804,7 +804,8 @@
           "bonus_rank": 5
         }
       ],
-      "event_count": 1481
+      "event_count": 1481,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::d34da01058ba48c2b55415cbe79f989f",
@@ -1523,7 +1524,8 @@
           "bonus_rank": 6
         }
       ],
-      "event_count": 1757
+      "event_count": 1757,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::6503b7b70782405eb4a1ad1e6d7b54b8",
@@ -2268,7 +2270,8 @@
           "bonus_rank": 13
         }
       ],
-      "event_count": 1652
+      "event_count": 1652,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::b5b4e829f2d14ce88064051422724f7d",
@@ -3013,7 +3016,8 @@
           "bonus_rank": 10
         }
       ],
-      "event_count": 1657
+      "event_count": 1657,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::85bc66341f5a4f0295493184eaf206de",
@@ -3835,7 +3839,8 @@
           "bonus_rank": 4
         }
       ],
-      "event_count": 1518
+      "event_count": 1518,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::c9185207365948958f5fc8abdfeaa336",
@@ -4632,7 +4637,8 @@
           "bonus_rank": 10
         }
       ],
-      "event_count": 1669
+      "event_count": 1669,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::7df8223f9c5341d8a6d6a0d19c611e91",
@@ -5350,7 +5356,8 @@
           "bonus_rank": 4
         }
       ],
-      "event_count": 1625
+      "event_count": 1625,
+      "carried_forward": true
     },
     {
       "match_id": "wpll::Football_Match::65829246cb1f460fb15f114587ba91ed",
