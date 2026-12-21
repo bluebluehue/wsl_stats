@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T19:46:33.283573Z",
+    "generated_at": "2026-12-21T21:51:40.038642Z",
     "refresh_interval_minutes": 15,
-    "candidate_match_count": 1,
+    "candidate_match_count": 0,
     "match_count": 1,
     "failures": [],
     "scoring_note": "Rules/Opta-derived involvement values reconciled against the official WSL Fantasy player-match feed.",
@@ -724,7 +724,8 @@
           "bonus_rank": 12
         }
       ],
-      "event_count": 1613
+      "event_count": 1613,
+      "carried_forward": true
     }
   ]
 }
